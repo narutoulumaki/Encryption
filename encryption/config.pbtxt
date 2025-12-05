@@ -1,0 +1,68 @@
+name: "InstanceSegmentation"
+platform: "onnxruntime_onnx"
+max_batch_size: 0
+
+input [
+  {
+    name: "images"
+    data_type: TYPE_FP32
+    dims: [1, 3, 480, 640]
+  },
+  {
+    name: "max_output_boxes_per_class"
+    data_type: TYPE_INT64
+    dims: [1]
+  },
+  {
+    name: "iou_threshold"
+    data_type: TYPE_FP32
+    dims: [1]
+  },
+  {
+    name: "score_threshold"
+    data_type: TYPE_FP32
+    dims: [1]
+  }
+]
+
+output [
+  {
+    name: "valid"
+    data_type: TYPE_INT64
+    dims: [-1]
+  },
+  {
+    name: "rois"
+    data_type: TYPE_FP32
+    dims: [-1, 4]
+  },
+  {
+    name: "scores"
+    data_type: TYPE_FP32
+    dims: [-1]
+  },
+  {
+    name: "class_ids"
+    data_type: TYPE_INT64
+    dims: [-1]
+  },
+  {
+    name: "masks"
+    data_type: TYPE_FP32
+    dims: [-1, 120, 160]
+  }
+]
+
+instance_group [
+  {
+    count: 1
+    kind: KIND_GPU
+    gpus: [0]
+  }
+]
+
+optimization {
+  graph {
+    level: 1
+  }
+}

@@ -1,0 +1,20 @@
+# Ignore large model files
+best.pt
+last.pt
+best.onnx
+interference.ffml
+interference_pwd.ffml
+interference.ffpl
+interference_pwd.ffpl
+
+# Ignore generated release artifacts
+Secure_Model_Release/
+Secure_Model_Release.zip
+
+# Ignore python cache
+__pycache__/
+*.pyc
+
+# Ignore keys (Usually bad practice to commit private keys, but user asked for "everything")
+# private_key.pem
+# public_key.pem

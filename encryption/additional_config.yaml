@@ -1,0 +1,31 @@
+ar_dataset: null
+color_class:
+  Service_instruction_sticker: '#00FF00'
+  Part_presence_Sticker: '#FF0000'
+  Wing_bolt: '#FFFF00'
+  Dust_cap_Ori: '#FF00FF'
+  Dust_cap_open: '#00FFFF'
+  Holes: '#FF8000'
+  Clamps_2: '#8000FF'
+  Safety_filter: '#00FF80'
+  FFPL_LOGO: '#FF0080'
+  Hologram: '#0080FF'
+  DC_Clamp_ori: '#00557F'
+  washer: '#FF4000'
+  u-seal: '#4000FF'
+  bolt: '#00FF40'
+  Tamper-sticker: '#FFA455'
+  Out-arrow: '#E4C5FF'
+  In-Arrow: '#FF7BF4'
+  Vacuum-indicater: '#66FFAB'
+draw_boundary: false
+image_extension: null
+instseg_ver: '4.2'
+mode: Default
+mode_config: null
+num_kpt: 0
+resize_strategy: letterbox
+show_angle: false
+show_bbox: true
+show_kpts: false
+show_mask: true
